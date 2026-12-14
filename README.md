@@ -1,6 +1,6 @@
 # Citas Claras — A&G Servicios de Salud
 
-Prototipo web académico que convierte el diseño de Canva de la Actividad 4 en una aplicación Python/Flask con base de datos local SQLite.
+Una aplicación web con Python/Flask con base de datos local SQLite.
 
 ## Requisitos
 - Python 3.10 o superior.
@@ -21,7 +21,7 @@ Abrir `http://127.0.0.1:5000` en el navegador. SQLite crea automáticamente `cit
 - Administrador: documento `admin-demo`, contraseña `1234`.
 - Paciente: crear una cuenta desde «Crear cuenta».
 
-El administrador de demostración se crea al iniciar la aplicación. Cambia la contraseña y `SECRET_KEY` antes de cualquier despliegue.
+El administrador de demostración se crea al iniciar la aplicación.
 
 ## Funcionalidades
 - Registro de pacientes con validación de campos, documento único, confirmación y hash de contraseña.
