@@ -1,4 +1,4 @@
-# Citas Claras — A&G Servicios de Salud
+# SaludYa — A&G Servicios de Salud
 
 Una aplicación web con Python/Flask con base de datos local SQLite.
 
@@ -41,7 +41,7 @@ El administrador de demostración se crea al iniciar la aplicación.
 - `static/`: estilos y JavaScript.
 
 ## Alcance y limitaciones
-Los servicios, sedes y franjas se basan en el prototipo Canva. Los datos son de prueba; las solicitudes no se transmiten a A&G ni reservan agenda real. No hay historia clínica, diagnóstico, facturación, integración con EPS ni notificaciones institucionales. No ingresar datos personales o clínicos reales. El administrador y clave incluidos son solo para demostración.
+Los servicios, sedes y franjas se basan en el prototipo Canva. Los datos son de prueba, las solicitudes no se transmiten a A&G ni reservan agenda real. No hay historia clínica, diagnóstico, facturación, integración con EPS ni notificaciones institucionales. No ingresar datos personales o clínicos reales. El administrador y clave incluidos son solo para demostración.
 
 ## Repositorio Git
 ```bash
@@ -55,4 +55,4 @@ git push -u origin main
 No subir `citas_inclusivas.db`, `.venv`, claves reales ni datos personales. El archivo `.gitignore` los excluye.
 
 ## Documentación incluida para el repositorio
-La carpeta `docs/` contiene el manual técnico PDF, los documentos base de las actividades 2 y 4 y el código original exportado desde Canva, como respaldo de trazabilidad del desarrollo.
+La carpeta `docs/` contiene el manual técnico PDF (Actividad 6 - Entrega final del proyecto), los documentos base de las actividades 2 y 4, como respaldo de trazabilidad del desarrollo.
